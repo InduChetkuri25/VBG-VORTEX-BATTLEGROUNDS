@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-edition="offline" data-site="true">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#0c1114" />
+    <title>VBG — Vortex Battlegrounds</title>
+    <link rel="icon" href="./icon.svg" />
+    <link rel="manifest" href="./app.webmanifest" />
+    <link rel="stylesheet" href="./app.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main id="home">
+      <div class="backdrop"></div>
+      <div class="shade"></div>
+      <div id="sparks"></div>
+      <header>
+        <button id="brand" aria-label="VBG Home" data-btn="home">
+          <svg viewBox="0 0 150 53" fill="currentColor" aria-hidden="true">
+            <g transform="translate(13,3) skewX(-13)">
+              <path d="M0 0H14L22 30 32 0H46L29 46H13Z" />
+              <path
+                fill-rule="evenodd"
+                d="M49 0H84L91 7V18L86 23L91 28V39L84 46H44L49 32ZM60 10V18H77V10ZM60 28V36H77V28Z"
+              />
+              <path d="M102 0H133V11H109V35H122V28H114V19H135V46H102L95 39V7Z" />
+            </g>
+          </svg>
+        </button>
+        <nav id="nav"></nav>
+        <div id="tools"></div>
+      </header>
+      <section id="lobby"></section>
+      <footer></footer>
+    </main>
+    <section id="arena" hidden>
+      <canvas id="screen" tabindex="0"></canvas>
+      <div id="hud"></div>
+      <div id="touch"></div>
+    </section>
+    <div id="overlay" hidden></div>
+    <div id="toast" hidden role="status"></div>
+  </body>
+</html>
