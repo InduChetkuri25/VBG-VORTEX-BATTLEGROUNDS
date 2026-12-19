@@ -2,6 +2,12 @@
 
 [Play the public guest game](https://induchetkuri25.github.io/VBG-VORTEX-BATTLEGROUNDS/). Use a current WebGL 2 browser with hardware acceleration. The game opens directly into the lobby. Choose Start Match for solo play with 19 AI opponents. On touch screens use landscape orientation. Press Space or tap Jump to leave the aircraft. Press again during freefall to open early or wait for automatic opening. Steer during descent.
 
+## Achievements
+
+Tap the trophy in the lobby or press J. Level 1 starts with Sky Scout and each additional 250 local XP unlocks another badge. Check the XP bar to see how close you are to your next title. Equip an earned badge or field medal and the associated title will appear in your profile. Select Use latest level to follow new unlocks automatically.
+
+All your previous level badges are available from saved XP. Field medals can be restored from your available match history. New personal bests persist beyond the last 100 matches. The game saves them in this browser or app. They do not transfer between devices. If you already played the web edition, refresh after the updated offline cache is ready.
+
 ## Locations and outfits
 
 Select the map panel or press M in the lobby. Choose a country or territory, search by name and select the city and administrative area. Press Select city. The game samples a scaled region around those coordinates. It will warn you if there is too little mapped land. Some small islands are unresolved. Featured maps remain available under the search panel. [Geography and scale](ASSETS.md).
