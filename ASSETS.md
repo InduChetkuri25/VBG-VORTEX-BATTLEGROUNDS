@@ -3,8 +3,9 @@
 Game identity and credit — VBG • Vortex Battlegrounds, CHETKURI INDU. The repository contains an Apache-2.0 license. Third-party materials retain their own licenses.
 
 - VBG lettering, operator and vehicle primitives, procedural environment geometry, shaders, equipment, interface, audio synthesis and animation code were created for this project. Audio runs locally through Web Audio. No sampled music, commercial game assets or hosted AI services are used.
-- The two PNGs in public are original AI-generated lobby and map-selection illustrations produced for this game. They are not gameplay captures, satellite images or surveys. The game renders its own geometry using elevation data.
+- The vanguard.png and maps.png images in public are original AI-generated lobby and map-selection illustrations produced for this game. They are not gameplay captures, satellite images or surveys. The game renders its own geometry using elevation data.
 - The world selector uses Natural Earth (public domain) distributed via world-atlas, with topojson-client (ISC). Lucide supplies UI icons (ISC and MIT). Fontsource supplies Barlow and Barlow Condensed (SIL OFL). Babylon.js is Apache-2.0 and ws is MIT. The build collects the applicable notices in dist/licenses.txt and embeds notices in the standalone file.
+- VBG app icons are generated for this release. QR Code Generator by Kazuhiko Arase is MIT licensed. Each laptop archive contains the original Node.js license and third-party notices for its included Node.js runtimes. Werift is a test-only dependency.
 - The elevation source subsets below are stored separately in terrain-source. Retain the upstream notices, terrain-source/COPYING, the source inputs and the conversion script with distributions of these data. The game code and input data are separate works.
 
 ## Real terrain sources
